@@ -1,11 +1,12 @@
 # Lifelike-Cellular-Automata
+
 Interactive Life-like Cellular Automata using JavaScript, React, and p5.js
 
 ## Usage
 
 Visit my site below:
 
-https://snowveiledviolets.github.io/LifelikeCellularAutomata
+https://snowveiledviolets.github.io/lifelike-cellular-automata
 
 ## Authors
 
