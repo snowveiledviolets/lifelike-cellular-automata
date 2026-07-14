@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/lifelike-cellular-automata/static/css/main.6d6d6b49.css",
+    "main.js": "/lifelike-cellular-automata/static/js/main.e348f7ff.js",
+    "static/media/gliderGif.gif": "/lifelike-cellular-automata/static/media/gliderGif.e2e95db49deee1f198e9.gif",
+    "index.html": "/lifelike-cellular-automata/index.html",
+    "main.6d6d6b49.css.map": "/lifelike-cellular-automata/static/css/main.6d6d6b49.css.map",
+    "main.e348f7ff.js.map": "/lifelike-cellular-automata/static/js/main.e348f7ff.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6d6d6b49.css",
+    "static/js/main.e348f7ff.js"
+  ]
+}
